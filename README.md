@@ -6,7 +6,7 @@ A live status badge for your README or website. It sends a `GET` to your health 
 
 [![status](https://status.hemk.dev/badge?url=https://hemk.dev/&lang=en)](https://hemk.dev)
 [![status](https://status.hemk.dev/badge?url=https://hemk.dev/&lang=en&label=hemk.dev&style=flat)](https://hemk.dev)
-[![status](https://status.hemk.dev/badge?url=https://racha.hemk.dev/health/&label=racha&size=sm)](https://racha.hemk.dev)
+[![status](https://status.hemk.dev/badge?url=https://racha.hemk.dev/health/&lang=en&label=racha&size=sm)](https://racha.hemk.dev)
 
 ## Usage
 
@@ -42,9 +42,9 @@ A 2xx response shows green with the latency. Anything else shows grey `indispon√
 
 [![status](https://status.hemk.dev/badge?url=https://racha.hemk.dev/health/&lang=en&theme=dark&style=flat&size=lg&label=racha&color=0a84ff&font=sans)](https://racha.hemk.dev)
 
-The latency is the endpoint's own: an app whose database sleeps when idle, like this one, can show a few seconds on the first view.
+The latency is the endpoint's own: an app whose database sleeps when idle can show a few seconds on the first view.
 
-> **Note:** results are cached for ~60 s per URL, with at most 10 measurements per minute per host. `localhost` and IP addresses are rejected.
+> **Note:** results are cached for ~60 s per URL, with at most 10 measurements per minute per host.
 
 ### Light and dark on GitHub
 
@@ -84,10 +84,6 @@ Types for `env` are generated from `wrangler.jsonc` and not committed. Run `npm 
 ## Contribution
 
 Contributions are welcome! Feel free to open an issue or submit a pull request if you have a way to improve this project.
-
-## Support
-
-_If you're using this repo, feel free to show support and give it a ‚≠ê star! It means a lot, thank you :)_
 
 ## Acknowledgements
 
